@@ -1,0 +1,19 @@
+event,acquisition_channel,user_id
+Activation,Organic,131
+Activation,Paid,128
+Activation,Referral,140
+Engagement,Organic,63
+Engagement,Paid,56
+Engagement,Referral,56
+Paid Conversion,Organic,20
+Paid Conversion,Paid,11
+Paid Conversion,Referral,13
+Retention,Organic,14
+Retention,Paid,8
+Retention,Referral,9
+Signup,Organic,244
+Signup,Paid,268
+Signup,Referral,273
+Visit,Organic,368
+Visit,Paid,398
+Visit,Referral,434

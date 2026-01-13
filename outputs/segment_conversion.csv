@@ -1,0 +1,10 @@
+acquisition_channel,company_size,paid_users
+Organic,Enterprise,9
+Organic,Mid-Market,4
+Organic,SMB,7
+Paid,Enterprise,5
+Paid,Mid-Market,3
+Paid,SMB,3
+Referral,Enterprise,5
+Referral,Mid-Market,5
+Referral,SMB,3
